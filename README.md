@@ -7,7 +7,7 @@ Mini RAG Search Engine is a self-contained, offline retrieval engine for questio
 | `corpus` | Generates a built-in synthetic multi-topic document corpus and labeled QA queries with graded relevance judgments for offline evaluation. | Done |
 | `chunker` | Provides text normalization, tokenization, and sliding-window overlapping chunking with parent document and span metadata. | Done |
 | `bm25` | Implements an Okapi BM25 inverted-index keyword retriever from scratch with configurable k1 and b parameters for top-k chunk scoring. | Done |
-| `lsa_retriever` | Constructs a TF-IDF term-chunk matrix and applies truncated SVD latent semantic analysis using NumPy and SciPy for dense cosine-similarity retrieval. | Planned |
+| `lsa_retriever` | Constructs a TF-IDF term-chunk matrix and applies truncated SVD latent semantic analysis using NumPy and SciPy for dense cosine-similarity retrieval. | Done |
 | `fusion` | Merges ranked candidate lists from heterogeneous retrievers via reciprocal rank fusion (RRF) and min-max normalized weighted score blending. | Planned |
 | `reranker` | Rescores top candidate chunks using a feature-based scorer combining exact phrase matches, query-term coverage, term proximity, and upstream retriever scores. | Planned |
 | `metrics` | Computes Recall@k, Mean Reciprocal Rank (MRR), and Normalized Discounted Cumulative Gain (nDCG@k) per query and aggregates mean evaluation reports. | Planned |
